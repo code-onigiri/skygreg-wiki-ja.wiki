@@ -1,1 +1,5 @@
-Welcome to the skygreg-wiki-ja wiki!
+ようこそSkyGregWikiに!
+
+このwikiはSkyGregに関する情報が乗っています。
+
+右のサイドバーを使ってページを移動してください。
