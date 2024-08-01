@@ -1,0 +1,1 @@
+[ホーム](https://github.com/code-onigiri/skygreg-wiki-ja/wiki)
